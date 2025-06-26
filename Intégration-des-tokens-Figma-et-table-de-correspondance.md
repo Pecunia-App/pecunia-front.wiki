@@ -17,7 +17,7 @@ Ce document explique comment importer et synchroniser les **Design Tokens** Figm
 
 ### 1. **Export Figma**
 
-- Le designer exporte les variables Figma via le plugin, ce qui génère les fichiers JSON dans [`tokens/import`](../tokens/import/).
+- Le designer exporte les variables Figma via le plugin, ce qui génère les fichiers JSON dans [`tokens/import`](https://github.com/Pecunia-App/pecunia-front/tree/feat/150-fondations-scss/tokens/import).
 
 ### 2. **Génération des SCSS et du mapping avec Style Dictionary**
 
