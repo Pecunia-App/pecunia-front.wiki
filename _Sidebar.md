@@ -3,6 +3,7 @@
 1. Tokens et variables
    1. [Intégration des tokens Figma](https://github.com/Pecunia-App/pecunia-front/wiki/Int%C3%A9gration-des-tokens-Figma-et-table-de-correspondance)
    1. [Table de correspondance des couleurs](https://github.com/Pecunia-App/pecunia-front/wiki/Table-de-correspondance-des-couleurs)
+   1. [Mixins pour gérer les couleurs des thèmes]
 1. Typographies
 1. Layout: variables et mixins
 1. Composants UI
