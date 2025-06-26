@@ -1,4 +1,4 @@
- # # Pecunia Design System - Wiki technique 
+ ## Pecunia Design System - Wiki technique 
 
 Ce wiki centralise toutes les conventions, tokens, outils SCSS ainsi que les composants UI de l'application
 
