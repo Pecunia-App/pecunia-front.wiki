@@ -1,5 +1,9 @@
 1. Informations générales
    1. [Home](https://github.com/Pecunia-App/pecunia-front/wiki#pecunia-design-system---wiki-technique)
+   1. gestion des états avec Angular
+      1. [Les signals: quand les utiliser]
+      1. [Paradigme de gestion: signals vs Classes]
+      1. [comosants UI: pattern signal, input, computed]
 1. Tokens et variables
    1. [Intégration des tokens Figma](https://github.com/Pecunia-App/pecunia-front/wiki/Int%C3%A9gration-des-tokens-Figma-et-table-de-correspondance)
    1. [Table de correspondance des couleurs](https://github.com/Pecunia-App/pecunia-front/wiki/Table-de-correspondance-des-couleurs)
