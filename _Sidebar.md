@@ -3,7 +3,7 @@
    1. gestion des états avec Angular
       1. [Les signals: quand les utiliser]
       1. [Paradigme de gestion: signals vs Classes]
-      1. [comosants UI: pattern signal, input, computed]
+      1. [comosants UI: pattern signal, input, computed](https://github.com/Pecunia-App/pecunia-front/wiki/Angular-%E2%80%94-Pattern-Signal---Input---Computed-vs-%60ngOnChanges%60)
 1. Tokens et variables
    1. [Intégration des tokens Figma](https://github.com/Pecunia-App/pecunia-front/wiki/Int%C3%A9gration-des-tokens-Figma-et-table-de-correspondance)
    1. [Table de correspondance des couleurs](https://github.com/Pecunia-App/pecunia-front/wiki/Table-de-correspondance-des-couleurs)
