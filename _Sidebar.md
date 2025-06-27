@@ -1,7 +1,7 @@
 1. Informations générales
    1. [Home](https://github.com/Pecunia-App/pecunia-front/wiki#pecunia-design-system---wiki-technique)
    1. gestion des états avec Angular
-      1. [Les signals: quand les utiliser]
+      1. [Les signals: quand les utiliser](https://github.com/Pecunia-App/pecunia-front/wiki/Quand-utiliser-les-%60Signals%60-en-Angular)
       1. [Paradigme de gestion: signals vs Classes](https://github.com/Pecunia-App/pecunia-front/wiki/Paradigmes-de-gestion-d'%C3%A9tat-en-Angular-:-Signals-vs-Classes)
       1. [composants UI: pattern signal, input, computed](https://github.com/Pecunia-App/pecunia-front/wiki/Angular-%E2%80%94-Pattern-Signal---Input---Computed-vs-%60ngOnChanges%60)
 1. Tokens et variables
