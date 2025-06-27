@@ -161,7 +161,7 @@ Le composant :
 L’icône est affichée via un `<span>` contenant une `mask-image` SVG.  
 La couleur est appliquée via `background-color: currentColor` en CSS.
 
-### Pourquoi utiliser mask-image au lieu de <img>?
+### Pourquoi utiliser mask-image au lieu de img?
 
 > L'utilisation de mask-image offre plusieurs avantages importants :
 >
