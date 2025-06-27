@@ -12,6 +12,7 @@
    1. [Gestion des polices](https://github.com/Pecunia-App/pecunia-front/wiki/Gestion-des-polices-%E2%80%93-Open-Sans)
    1. [Mixin](https://github.com/Pecunia-App/pecunia-front/wiki/Mixin-typographie)
 1. Layout: variables et mixins
+   1. [Mixin Media query et breakpoint](https://github.com/Pecunia-App/pecunia-front/wiki/Breakpoints-et-media-query)
 1. Composants UI
    1. Icons
       1. listes des icons
