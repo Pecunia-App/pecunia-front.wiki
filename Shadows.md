@@ -4,7 +4,7 @@ le fichier gère le système des ombres
 
 ***Il reprend les éléments du DS sous figma***
 
-![alt text](shadows.png)
+![image](https://github.com/user-attachments/assets/ac1b1b5c-4683-4996-b36f-33f396ea8614)
 
 ```scss
 @use 'sass:map';
