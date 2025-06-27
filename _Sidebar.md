@@ -14,7 +14,8 @@
 1. Layout: variables et mixins
    1. [Mixin Media query et breakpoint](https://github.com/Pecunia-App/pecunia-front/wiki/Breakpoints-et-media-query)
    1. [Espacements , margin, padding et radius](https://github.com/Pecunia-App/pecunia-front/wiki/Espacements,-margin,-padding-et-radius)
-   1. [Flexbox]()
+   1. [Flexbox](https://github.com/Pecunia-App/pecunia-front/wiki/Flexbox)
+   1. [Shadows]()
 1. Composants UI
    1. Icons
       1. listes des icons
