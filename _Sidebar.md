@@ -16,7 +16,7 @@
    1. [Espacements , margin, padding et radius](https://github.com/Pecunia-App/pecunia-front/wiki/Espacements,-margin,-padding-et-radius)
    1. [Flexbox](https://github.com/Pecunia-App/pecunia-front/wiki/Flexbox)
    1. [Shadows](https://github.com/Pecunia-App/pecunia-front/wiki/Shadows)
-   1. [exemple sur un bouton]
+   1. [exemple sur un bouton](https://github.com/Pecunia-App/pecunia-front/wiki/exemple-utilisation-plusieurs-mixins)
 1. Composants UI
    1. Icons
       1. listes des icons
