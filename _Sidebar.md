@@ -10,7 +10,7 @@
    1. [Mixins pour gérer les couleurs des thèmes](https://github.com/Pecunia-App/pecunia-front/wiki/Mixins-pour-g%C3%A9rer-les-th%C3%A8mes-(dark-et-light))
 1. Typographies
    1. [Gestion des polices](https://github.com/Pecunia-App/pecunia-front/wiki/Gestion-des-polices-%E2%80%93-Open-Sans)
-   1. [Mixin]
+   1. [Mixin](https://github.com/Pecunia-App/pecunia-front/wiki/Mixin-typographie)
 1. Layout: variables et mixins
 1. Composants UI
    1. Icons
