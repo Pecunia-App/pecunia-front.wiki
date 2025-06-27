@@ -20,4 +20,4 @@
 1. Composants UI
    1. Icons
       1. [listes des icons](https://github.com/Pecunia-App/pecunia-front/wiki/Liste-icons)
-      1. Mixin
+      1. [Composant et accessibilité](https://github.com/Pecunia-App/pecunia-front/wiki/Composant-UI-%E2%80%90-icon)
