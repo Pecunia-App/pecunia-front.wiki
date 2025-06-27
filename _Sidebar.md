@@ -19,5 +19,5 @@
    1. [exemple sur un bouton](https://github.com/Pecunia-App/pecunia-front/wiki/exemple-utilisation-plusieurs-mixins)
 1. Composants UI
    1. Icons
-      1. listes des icons
+      1. [listes des icons](https://github.com/Pecunia-App/pecunia-front/wiki/Liste-icons)
       1. Mixin
