@@ -7,3 +7,6 @@
 1. Typographies
 1. Layout: variables et mixins
 1. Composants UI
+   1. Icons
+      1. listes des icons
+      1. Mixin
