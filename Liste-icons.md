@@ -4,7 +4,7 @@ Ce tableau présente les icônes disponibles dans notre application, basées sur
 
 | Nom logique (Angular) | Aperçu |
 |------------------------|--------|
-| album | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/album.svg" alt="album" width="24" height="24" style="filter: invert(0.5);"> |
+| album | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/album.svg" alt="album" width="24" height="24" style="filter: invert(0.5); background-color: #fffff; padding: 4px; border-radius: 4px;"> |
 | arrow-left | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/arrow-left.svg" alt="arrow-left" width="24" height="24" style="filter: invert(0.5);"> |
 | arrow-right | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/arrow-right.svg" alt="arrow-right" width="24" height="24" style="filter: invert(0.5);"> |
 | baby | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/baby.svg" alt="baby" width="24" height="24" style="filter: invert(0.5);"> |
@@ -43,19 +43,14 @@ Ce tableau présente les icônes disponibles dans notre application, basées sur
 | ham | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/ham.svg" alt="ham" width="24" height="24" style="filter: invert(0.5);"> |
 | hamburger | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/hamburger.svg" alt="hamburger" width="24" height="24" style="filter: invert(0.5);"> |
 | hammer | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/hammer.svg" alt="hammer" width="24" height="24" style="filter: invert(0.5);"> |
-| home | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/home.svg" alt="home" width="24" height="24" style="filter: invert(0.5);"> |
 | hospital | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/hospital.svg" alt="hospital" width="24" height="24" style="filter: invert(0.5);"> |
 | house | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/house.svg" alt="house" width="24" height="24" style="filter: invert(0.5);"> |
-| info | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/info.svg" alt="info" width="24" height="24" style="filter: invert(0.5);"> |
 | landmark | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/landmark.svg" alt="landmark" width="24" height="24" style="filter: invert(0.5);"> |
 | layout-grid | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/layout-grid.svg" alt="layout-grid" width="24" height="24" style="filter: invert(0.5);"> |
 | lock | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/lock.svg" alt="lock" width="24" height="24" style="filter: invert(0.5);"> |
-| log-out | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/log-out.svg" alt="log-out" width="24" height="24" style="filter: invert(0.5);"> |
 | luggage | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/luggage.svg" alt="luggage" width="24" height="24" style="filter: invert(0.5);"> |
 | mail | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/mail.svg" alt="mail" width="24" height="24" style="filter: invert(0.5);"> |
 | martini | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/martini.svg" alt="martini" width="24" height="24" style="filter: invert(0.5);"> |
-| menu | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/menu.svg" alt="menu" width="24" height="24" style="filter: invert(0.5);"> |
-| minus | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/minus.svg" alt="minus" width="24" height="24" style="filter: invert(0.5);"> |
 | music | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/music.svg" alt="music" width="24" height="24" style="filter: invert(0.5);"> |
 | palette | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/palette.svg" alt="palette" width="24" height="24" style="filter: invert(0.5);"> |
 | party-popper | <img src="https://github.com/Pecunia-App/pecunia-front/blob/feat/150-fondations-scss/src/assets/icons/lucide/party-popper.svg" alt="party-popper" width="24" height="24" style="filter: invert(0.5);"> |
