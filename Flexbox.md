@@ -6,9 +6,11 @@ La mixin `flex-center`est un raccourci pour un élément horizontalement et vert
 
 ```scss
 @mixin  flex-center {
-display: flex;
-justify-content: center;
-align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: $space-16;
 }
 ```
 ### Exemple d'utilisation
@@ -25,32 +27,26 @@ La mixin `flex`
 C'est un mixin flexible qui permet de configurer n'importe quelle propriété flexbox. On peut spécifier une seule ou toutes les propriétés.
 
 ```scss
-@mixin  flex(
-$dir: null,
-$wrap: null,
-$justify: null,
-$align: null,
-$gap: null
-) {
+@mixin flex($dir: null, $wrap: null, $justify: null, $align: null, $gap: null) {
+  display: flex;
 
-display: flex;
+  @if $dir != null {
+    flex-direction: $dir;
+  }
+  @if $wrap != null {
+    flex-wrap: $wrap;
+  }
+  @if $justify != null {
+    justify-content: $justify;
+  }
+  @if $align != null {
+    align-items: $align;
+  }
+  @if $gap != null {
+    gap: size($gap);
+  }
+}
 
-@if  $dir  !=  null {
-flex-direction: $dir;
-}
-@if  $wrap  !=  null {
-flex-wrap: $wrap;
-}
-@if  $justify  !=  null {
-justify-content: $justify;
-}
-@if  $align  !=  null {
-align-items: $align;
-}
-@if  $gap  !=  null {
-gap: $gap;
-}
-}
 ```
  Les paramètres en détail
 
@@ -79,15 +75,20 @@ gap: $gap;
   - `flex-end` : en bas/à la fin
   - `baseline` : alignés sur la ligne de base du texte
 
-- **$gap** : Espace entre les éléments (utilise les variables `$space-*`)
-  - Exemple: `$space-8` pour 8px d'espacement
+- **$gap** :  Espace entre les éléments (utilise une clé du map spacing comme 'space-8', ou une valeur CSS)
+  - Exemple: `space-8` pour 8px d'espacement
+
+```scss
+@include flex($gap: 'space-8');    // 8px (en rem)
+@include flex($gap: 1.25rem);  
+```
 
 1. Une barre de navigation horizontale avec espace entre les éléments
 
 ```scss
 .navbar {
   @include flex($justify: space-between, $align: center);
-  padding: $space-4 $space-8;
+  padding: space-4 space-8;
 }
 ```
 
@@ -95,7 +96,7 @@ gap: $gap;
 
 ```scss
 .menu-items {
-  @include flex($dir: column, $gap: $space-8);
+  @include flex($dir: column, $gap: space-8);
 }
 ```
 
@@ -103,7 +104,7 @@ gap: $gap;
 
 ```scss
 .image-gallery {
-  @include flex($wrap: wrap, $gap: $space-16, $justify: center);
+  @include flex($wrap: wrap, $gap: space-16, $justify: center);
 }
 ```
 
@@ -111,11 +112,11 @@ gap: $gap;
 
 ```scss
 .form-group {
-  @include flex($dir: column, $gap: $space-4);
+  @include flex($dir: column, $gap: space-4);
   
   @include mq(tablet) {
     // Change en horizontal sur tablette et +
-    @include flex($dir: row, $align: center, $gap: $space-8);
+    @include flex($dir: row, $align: center, $gap: space-8);
   }
 }
 ```
@@ -127,7 +128,7 @@ En utilisant  `null`  comme valeur par défaut, on peut spécifier  **uniquement
 ```scss
 // Seulement direction et gap
 .sidebar {
-  @include flex($dir: column, $gap: $space-16);
+  @include flex($dir: column, $gap: space-16);
 }
 
 // Génère seulement :
