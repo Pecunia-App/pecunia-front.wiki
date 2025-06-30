@@ -13,6 +13,11 @@ $space-14: px-to-rem(14); // 14px
 $space-16: px-to-rem(16); // 16px
 $space-24: px-to-rem(24); // 24px
 $space-32: px-to-rem(32); // 32px
+$space-48: px-to-rem(48); // 48px
+$space-64: px-to-rem(64); // 64px
+$space-80: px-to-rem(80); // 80px
+$space-96: px-to-rem(96); // 96px
+$space-128: px-to-rem(128); // 128px
 
   
 $radius-sm: 4px;
@@ -29,18 +34,17 @@ Plusieurs mixins utilitaires sont aussi présentes dans `layout` pour gérer les
 ## padding et margin
 
 ```scss
-@mixin  margin($top, $right: null, $bottom: null, $left: null) {
-margin-top: $top;
-margin-right: if($right  !=  null, $right, $top);
-margin-bottom: if($bottom  !=  null, $bottom, $top);
-margin-left: if($left  !=  null, $left, if($right  !=  null, $right, $top));
+@mixin margin($top, $right: null, $bottom: null, $left: null) {
+  margin-top: size($top);
+  margin-right: if($right != null, size($right), size($top));
+  margin-bottom: if($bottom != null, size($bottom), size($top));
+  margin-left: if($left != null, size($left), if($right != null, size($right), size($top)));
 }
-
-@mixin  padding($top, $right: null, $bottom: null, $left: null) {
-padding-top: $top;
-padding-right: if($right  !=  null, $right, $top);
-padding-bottom: if($bottom  !=  null, $bottom, $top);
-padding-left: if($left  !=  null, $left, if($right  !=  null, $right, $top));
+@mixin padding($top, $right: null, $bottom: null, $left: null) {
+  padding-top: size($top);
+  padding-right: if($right != null, size($right), size($top));
+  padding-bottom: if($bottom != null, size($bottom), size($top));
+  padding-left: if($left != null, size($left), if($right != null, size($right), size($top)));
 }
 ```
 Ces deux mixins simplifient l'écriture des marges et des padding dans l'application. Elles fonctionnent exactement comme les propriétés CSS  `margin`  et  `padding`, mais avec plus de flexibilité.
@@ -95,7 +99,7 @@ Exemple 1 : Une valeur (même espacement partout)
 
 ```scss
 .card {
-  @include padding($space-8);
+  @include padding(space-8);
 }
 
 // Généré en CSS :
@@ -110,7 +114,7 @@ Exemple 1 : Une valeur (même espacement partout)
 Exemple 2 : Deux valeurs (vertical/horizontal)
 ```scss
 .button {
-  @include padding($space-4, $space-8);
+  @include padding(space-4, space-8);
 }
 
 // Généré en CSS :
@@ -125,7 +129,7 @@ Exemple 2 : Deux valeurs (vertical/horizontal)
 Exemple 3 : Valeurs spécifiques pour chaque côté
 ```scss
 .header {
-  @include margin($space-16, $space-8, $space-4, $space-8);
+  @include margin(space-16, space-8, space-4, space-8);
 }
 
 // Généré en CSS :
@@ -140,7 +144,7 @@ Exemple 3 : Valeurs spécifiques pour chaque côté
 Exemple 4 : Valeurs nulles pour omettre certains côtés
 ```scss
 .section {
-  @include padding($space-8, null, $space-16);
+  @include padding(space-8, null, space-16);
 }
 
 // Généré en CSS :
