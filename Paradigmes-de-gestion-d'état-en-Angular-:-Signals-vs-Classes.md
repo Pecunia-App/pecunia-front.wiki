@@ -40,8 +40,8 @@ En informatique, une abstraction réactive désigne un modèle ou une couche log
 Dans le cadre des signaux avec Angular :
 
 Un signal est une primitive réactive introduite dans Angular pour gérer l’état de façon déclarative et réactive.
-Une abstraction réactive avec les signaux signifie que tu manipules des valeurs (états, données) via des objets ou fonctions qui "savent" notifier automatiquement les parties de l’application qui en dépendent dès qu’il y a un changement.
-Cela évite d’avoir à gérer manuellement les subscriptions, le changement de détection, ou les flux d’événements : tu déclares tes dépendances, et Angular s’occupe de réagir aux changements.
+Une abstraction réactive avec les signaux signifie que l'on peut manipuler des valeurs (états, données) via des objets ou fonctions qui "savent" notifier automatiquement les parties de l’application qui en dépendent dès qu’il y a un changement.
+Cela évite d’avoir à gérer manuellement les subscriptions, le changement de détection, ou les flux d’événements : on déclare des dépendances, et Angular s’occupe de réagir aux changements.
 
 ### Exemple équivalent :
 
