@@ -22,7 +22,7 @@ export class MyComponent {
 ```
 
 ####  Problème :
-- L’Angular change detection (basée sur **Zone.js**) doit **scruter** les changements potentiels **partout** dans le template et la hiérarchie.
+- Le mécanisme de détection des changement d'Angular (basée sur **Zone.js**) doit **scruter** les changements potentiels **partout** dans le template et la hiérarchie.
 - Pour détecter un changement de `count`, Angular déclenche une **boucle de vérification** (digestion), typiquement à chaque `click`, `HTTP`, ou `setTimeout`.
 
 > 👉 C’est une approche **pull-based** : Angular *vérifie* l’état pour savoir s’il a changé.
