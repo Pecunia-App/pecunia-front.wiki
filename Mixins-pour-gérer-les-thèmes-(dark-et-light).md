@@ -47,7 +47,7 @@ Un système centralisé permet de faire correspondre un token logique à la bonn
 
 - `themed-block($props-map)` :  
   Ce mixin applique plusieurs propriétés CSS selon le thème actif.  
-  Tu lui donnes une liste de propriétés et il les applique automatiquement pour chaque thème.
+ Il les applique automatiquement pour chaque thème ***une liste de propriété simple*** qu'on lui donne
 
 - On utilise `:host-context([data-theme='#{$theme-name}'])` pour que le style change tout seul quand le thème change, sans toucher au code du composant.
 
