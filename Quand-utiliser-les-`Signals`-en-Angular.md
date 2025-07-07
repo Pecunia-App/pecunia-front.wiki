@@ -5,9 +5,8 @@
 ### Exemples :
 - Boutons
 - Icônes
+- inputs
 - Dropdowns
-- Sliders
-- Switches
 
 ### Pourquoi ?
 - Mise à jour immédiate sans re-render global
