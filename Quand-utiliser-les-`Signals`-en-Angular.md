@@ -10,7 +10,7 @@
 - Switches
 
 ### Pourquoi ?
-- Mise à jour immédiate et fine-grainée sans re-render global
+- Mise à jour immédiate sans re-render global
 - Pas de gestion d’abonnement / désabonnement
 - Code plus simple et lisible
 - Très performant pour l’état local et synchrone
