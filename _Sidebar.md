@@ -22,3 +22,4 @@
       1. [listes des icons](https://github.com/Pecunia-App/pecunia-front/wiki/Liste-icons)
       1. [Composant et accessibilité](https://github.com/Pecunia-App/pecunia-front/wiki/Composant-UI-%E2%80%90-icon)
    1. [Boutons](https://github.com/Pecunia-App/pecunia-front/wiki/composant-UI-bouton)
+   1. [Inputs](https://github.com/Pecunia-App/pecunia-front/wiki/Composant-UI-Input)
